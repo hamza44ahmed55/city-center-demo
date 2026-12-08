@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="سيتي سنتر للملابس الرجالي في 160 شارع نادي إمبابة الرياضي، إمبابة.">
+  <title>سيتي سنتر للملابس الرجالي</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --charcoal: #1F2328;
+      --black: #14171A;
+      --white: #FFFFFF;
+      --steel: #8A9099;
+      --rule: #E3E5E8;
+      --copper: #B06A3B;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--charcoal);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.9;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .notice {
+      padding: 7px 16px;
+      background: var(--black);
+      color: var(--white);
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .site-header {
+      background: var(--charcoal);
+      color: var(--white);
+    }
+
+    .header-inner,
+    main,
+    .footer-inner {
+      width: min(100% - 40px, 1080px);
+      margin-inline: auto;
+    }
+
+    .header-inner {
+      min-height: 98px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .shop-name {
+      margin: 0;
+      font-size: clamp(20px, 4vw, 27px);
+      font-weight: 800;
+      line-height: 1.5;
+    }
+
+    .shop-area {
+      margin: 2px 0 0;
+      color: #C5C9CE;
+      font-size: 13px;
+    }
+
+    .trade-label {
+      direction: ltr;
+      text-align: left;
+      color: #C5C9CE;
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      white-space: nowrap;
+    }
+
+    main {
+      padding-bottom: 36px;
+    }
+
+    .hero {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .eyebrow {
+      margin: 0 0 13px;
+      color: var(--steel);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(29px, 6vw, 50px);
+      font-weight: 900;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+
+    .hero-copy {
+      max-width: 650px;
+      margin: 14px 0 24px;
+      color: #4D535A;
+      font-size: 17px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 24px;
+      border: 1px solid var(--charcoal);
+      border-radius: 2px;
+      background: var(--charcoal);
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 160ms ease;
+    }
+
+    .button:hover {
+      background: var(--black);
+    }
+
+    .button-primary {
+      min-height: 60px;
+      padding-inline: 30px;
+      border-color: var(--copper);
+      background: var(--copper);
+    }
+
+    .button-primary:hover {
+      background: #96562F;
+    }
+
+    .section {
+      padding: 43px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-title {
+      margin: 0 0 20px;
+      font-size: clamp(23px, 4vw, 31px);
+      font-weight: 900;
+      line-height: 1.5;
+    }
+
+    .offer-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 23px 25px;
+      border: 1px solid var(--rule);
+    }
+
+    .offer-name {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .offer-copy {
+      margin: 5px 0 0;
+      color: #555B62;
+      font-size: 15px;
+    }
+
+    .offer-panel .button {
+      flex: 0 0 auto;
+    }
+
+    .photo-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .photo-placeholder {
+      min-height: 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 8px;
+      border: 1px solid var(--rule);
+      color: #626972;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .photo-placeholder svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: var(--steel);
+      stroke-width: 1.5;
+    }
+
+    .visit-block {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 22px 24px;
+      border: 1px solid var(--rule);
+    }
+
+    .visit-details {
+      display: grid;
+      gap: 12px;
+    }
+
+    .detail-label {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--steel);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .detail-value {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .contact-link,
+    .map-link {
+      text-decoration: underline;
+      text-decoration-color: #AEB3B9;
+      text-underline-offset: 4px;
+    }
+
+    .map-link {
+      flex: 0 0 auto;
+      margin-top: 23px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .demo-note {
+      margin: 28px 0 0;
+      color: #555B62;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    footer {
+      background: var(--charcoal);
+      color: var(--white);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block: 20px;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    .footer-credit {
+      color: #C5C9CE;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner,
+      main,
+      .footer-inner {
+        width: min(100% - 32px, 1080px);
+      }
+
+      .header-inner {
+        min-height: 88px;
+        gap: 10px;
+      }
+
+      .shop-name {
+        font-size: 19px;
+      }
+
+      .shop-area {
+        font-size: 12px;
+      }
+
+      .trade-label {
+        font-size: 8px;
+        letter-spacing: 0.16em;
+      }
+
+      .hero {
+        padding: 51px 0 45px;
+      }
+
+      .hero-copy {
+        font-size: 15px;
+      }
+
+      .section {
+        padding: 34px 0;
+      }
+
+      .offer-panel,
+      .visit-block {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+        padding: 19px;
+      }
+
+      .offer-panel .button {
+        align-self: flex-start;
+      }
+
+      .photo-row {
+        gap: 7px;
+      }
+
+      .photo-placeholder {
+        min-height: 136px;
+        padding-inline: 5px;
+        font-size: 11px;
+      }
+
+      .map-link {
+        align-self: flex-start;
+        margin-top: 0;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="notice">نسخة مقترحة من حمزة أحمد — تصميم تجريبي وليس الموقع الرسمي</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <h1 class="shop-name">سيتي سنتر للملابس الرجالي</h1>
+        <p class="shop-area">إمبابة</p>
+      </div>
+      <div class="trade-label" lang="en">CITY CENTER — MENSWEAR</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">ملابس رجالي في إمبابة</p>
+      <h2 id="hero-title">ملابس رجالي في سيتي سنتر، في 160 شارع نادي إمبابة الرياضي بإمبابة.</h2>
+      <p class="hero-copy">للاستفسار عن المحل، تواصلوا معنا عبر واتساب.</p>
+      <a class="button button-primary" href="https://wa.me/201001325579?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84">تواصلوا عبر واتساب</a>
+    </section>
+
+    <section class="section" aria-labelledby="offer-title">
+      <h2 class="section-title" id="offer-title">اللي بنقدمه</h2>
+      <div class="offer-panel">
+        <div>
+          <p class="offer-name">ملابس رجالي</p>
+          <p class="offer-copy">المحل موجود في إمبابة، في 160 شارع نادي إمبابة الرياضي.</p>
+        </div>
+        <a class="button" href="https://wa.me/201001325579?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84">اسألوا عبر واتساب</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="photos-title">
+      <h2 class="section-title" id="photos-title">صور من المحل</h2>
+      <div class="photo-row">
+        <div class="photo-placeholder">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.5" y="4.5" width="17" height="15" rx="1"></rect>
+            <circle cx="9" cy="10" r="1.5"></circle>
+            <path d="m5 17 4.5-4 3 2 2.5-2 4 4"></path>
+          </svg>
+          <span>مكان صورة — تُضاف صوركم عند إرسالها</span>
+        </div>
+        <div class="photo-placeholder">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.5" y="4.5" width="17" height="15" rx="1"></rect>
+            <circle cx="9" cy="10" r="1.5"></circle>
+            <path d="m5 17 4.5-4 3 2 2.5-2 4 4"></path>
+          </svg>
+          <span>مكان صورة — تُضاف صوركم عند إرسالها</span>
+        </div>
+        <div class="photo-placeholder">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.5" y="4.5" width="17" height="15" rx="1"></rect>
+            <circle cx="9" cy="10" r="1.5"></circle>
+            <path d="m5 17 4.5-4 3 2 2.5-2 4 4"></path>
+          </svg>
+          <span>مكان صورة — تُضاف صوركم عند إرسالها</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="visit-title">
+      <h2 class="section-title" id="visit-title">زيارة المحل</h2>
+      <div class="visit-block">
+        <div class="visit-details">
+          <div>
+            <span class="detail-label">العنوان</span>
+            <p class="detail-value">160 شارع نادي إمبابة الرياضي، إمبابة</p>
+          </div>
+          <div>
+            <span class="detail-label">واتساب</span>
+            <p class="detail-value"><a class="contact-link" href="https://wa.me/201001325579?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84">010 0132 5579</a></p>
+          </div>
+          <div>
+            <span class="detail-label">الهاتف</span>
+            <p class="detail-value"><a class="contact-link" href="tel:+201001325579">010 0132 5579</a></p>
+          </div>
+        </div>
+        <a class="map-link" href="https://maps.google.com/?q=شارع+نادي+إمبابة+الرياضي+إمبابة">افتح الموقع على الخريطة</a>
+      </div>
+    </section>
+
+    <p class="demo-note">الصفحة دي معمولة عشان تشوفوا شكل موقع لمحلكم، والصور والأسعار بتتضاف لما تبعتوها.</p>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>سيتي سنتر للملابس الرجالي — 160 شارع نادي إمبابة الرياضي، إمبابة.</p>
+      <p class="footer-credit">نسخة تجريبية من حمزة أحمد.</p>
+    </div>
+  </footer>
+</body>
+</html>
